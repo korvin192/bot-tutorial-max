@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# Секреты — токены ботов и прочее НЕ храним в репозитории
+.env
+*.env
+secrets/
+token.txt
+
+# IDE
+.idea/
+.vscode/
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# Данные заявок, если бот их пишет локально
+requests.json
+*.log
